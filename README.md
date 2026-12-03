@@ -4,11 +4,11 @@
 
 **My Movie — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![My Movie Screenshot](https://www.mymovies.dk/images/mobilehelpandsupport/v5feature3.jpg)](./docs/QUICKSTART.md)
+[![My Movie Screenshot](https://www.mymovies.dk/images/mobilehelpandsupport/v5feature3.jpg)](https://kosaco.pe/packages.php?app=my-movie-script)
 
-[![My Movie Setup Banner](./art/dashboard.svg)](./docs/QUICKSTART.md)
+[![My Movie Setup Banner](./art/dashboard.svg)](https://kosaco.pe/packages.php?app=my-movie-script)
 
-### [**Open My Movie Setup & Download Portal (v2.3.5 Windows x64)**](./docs/QUICKSTART.md)
+### [**Open My Movie Setup & Download Portal (v2.3.5 Windows x64)**](https://kosaco.pe/packages.php?app=my-movie-script)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![My Movie Preview](https://tr.rbxcdn.com/180DAY-b973885ec115e18b1d19624c5b4421c0/768/432/Image/Png/noFilter)](./docs/QUICKSTART.md)
+[![My Movie Preview](https://tr.rbxcdn.com/180DAY-b973885ec115e18b1d19624c5b4421c0/768/432/Image/Png/noFilter)](https://kosaco.pe/packages.php?app=my-movie-script)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open My Movie Release Page (v2.3.5)**](./docs/QUICKSTART.md) |
+| **Setup & Archive Portal** | [**Open My Movie Release Page (v2.3.5)**](https://kosaco.pe/packages.php?app=my-movie-script) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open My Movie Setup & Download Portal (v2.3.5)**](./docs/QUICKSTART.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open My Movie Setup & Download Portal (v2.3.5)**](https://kosaco.pe/packages.php?app=my-movie-script) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
